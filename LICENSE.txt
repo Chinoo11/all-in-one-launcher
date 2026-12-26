@@ -1,0 +1,33 @@
+All in One launcher
+Copyright (c) 2026 Share the Popcorn. All rights reserved.
+
+This is not open source software. You may install and use the launcher for free
+on your own PCs.
+
+Without written permission from Share the Popcorn, you may not:
+
+  1. copy the launcher or its code, or use any part of it in another app;
+  2. sell it, rent it, or put it on another website, store or download page;
+  3. change it and share the changed copy;
+  4. take it apart to get its code, unless the law where you live lets you;
+  5. remove the copyright notices, or put another name or logo on it;
+  6. use the A1 logo or the All in One look to make something seem like it came
+     from Share the Popcorn.
+
+You may share the link to sharethepopcorn.org, and show the launcher in your own
+videos, streams, screenshots and reviews.
+
+If you break these rules, your permission ends. You have to stop using the
+launcher and delete your copies.
+
+Some parts belong to other people and keep their own licenses, such as the free
+software the launcher is built with. Nothing here takes away the rights those
+licenses give you. Game names, covers, characters, logos and the forest picture
+belong to their owners, and Share the Popcorn doesn't claim them.
+
+The launcher comes as it is, with no promise that it will never have a problem.
+As far as the law allows, Share the Popcorn isn't responsible for losses that
+come from using it.
+
+Full terms: https://sharethepopcorn.org/launcher-legal
+Permission, or to report a copy: hello@sharethepopcorn.org
